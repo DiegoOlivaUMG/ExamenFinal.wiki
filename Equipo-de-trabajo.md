@@ -5,3 +5,5 @@ Para poder realizar la aplicación de forma ordenada se deben de tener diferente
 -	Programador 1
 -	Programador 2 
 -	Desarrollador de base de datos  
+
+
