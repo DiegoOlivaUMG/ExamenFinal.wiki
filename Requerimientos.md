@@ -1,0 +1,6 @@
+-	Control de los ingresos 
+-	Corte de caja diarios 
+-	Estadística de los juegos utilizados y cantidad de juegos en el paquete sin limites 
+-	Pago con tarjeta de crédito o debito 
+-	Código QR 
+-	Restricción al ya no tener juegos disponibles
